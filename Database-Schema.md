@@ -1,4 +1,4 @@
-[Database Schema](https://drive.google.com/file/d/1qW7R-Yvdv4zHREQDRZvypfan8R7iHzUY/view?usp=sharing)
+[Database Schema](https://drive.google.com/file/d/16BYPCdLL9YhPU8cabzXXX2g5WdjtEwNp/view?usp=sharing)
 
 ## Companies
 | Column | Type | Attributes |
