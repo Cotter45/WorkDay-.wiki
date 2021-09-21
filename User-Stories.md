@@ -41,8 +41,8 @@ As a logged out user visiting a page I would like to see all public information 
 **User Story**
 As a Company user there will be extra information needed so I will have to specify that this is the type of account I would like to create. As a regular user I will not be able to make an account but I would like to be able to specify my company and either request access or login with the account that was created for me with the provided credentials.
 **Acceptance Criteria** 
-- [ ] Separate log in options for Company or Employee
-- [ ] Successful Company log in leads to Company home page with editor enabled
+- [ ] Separate log in options for Company or User
+- [ ] Successful Company log in leads to Company home page with editor options
 - [ ] Successful Employee request will display pending approval and contact information
 - [ ] Successful Employee login will display employee page after login
 
