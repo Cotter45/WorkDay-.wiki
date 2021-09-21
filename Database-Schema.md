@@ -1,4 +1,4 @@
-[Database Schema](https://drive.google.com/file/d/16BYPCdLL9YhPU8cabzXXX2g5WdjtEwNp/view?usp=sharing)
+[Database Schema](https://drive.google.com/file/d/1yAy7L6yEohoCunBMNtxA2ZFawaXQQ3Ir/view?usp=sharing)
 
 ## Companies
 | Column | Type | Attributes |
@@ -19,13 +19,26 @@
 |------------|----------|--------|
 | id | int | pk |
 | name | string | not null |
-| company_id | int | fk > companies.id |
+
+## Company Industries
+| Column | Type | Attributes |
+|------------|----------|--------|
+| id | int | pk |
+| company_id | int | not null, fk > companies.id |
+| industry_id | int | not null, fk > industries.id |
 
 ## Perks 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
 | name | string | not null |
+| company_id | int | fk > companies.id |
+
+## Company Perks 
+| Column | Type | Attributes |
+|------------|----------|--------|
+| id | int | pk |
+| perk_id | int | not null, fk > perks.id |
 | company_id | int | fk > companies.id |
 
 ## Users 
