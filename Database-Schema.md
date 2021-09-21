@@ -1,6 +1,6 @@
 [Database Schema](https://drive.google.com/file/d/1qW7R-Yvdv4zHREQDRZvypfan8R7iHzUY/view?usp=sharing)
 
-** Companies
+## Companies
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
@@ -12,21 +12,21 @@
 | founded | date | |
 | location | string | |
 
-** Industries 
+## Industries 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
 | name | string | not null |
 | company_id | int | fk > companies.id |
 
-** Perks 
+## Perks 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
 | name | string | not null |
 | company_id | int | fk > companies.id |
 
-** Users 
+## Users 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
@@ -41,28 +41,28 @@
 | team_id | int | fk > teams.id |
 | current_company | int | fk - companies.id |
 
-** Employee_Approval
+## Employee_Approval
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
 | user_id | int | fk > users.id |
 | validated | boolean | not null, default: false |
 
-** Follows 
+## Follows 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
 | user_id | int | fk > users.id |
 | company_id | int | fk > companies.id |
 
-** Teams 
+## Teams 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
 | name | string | not null |
 | company_id | int | fk > companies.id |
 
-** Roles 
+## Roles 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
@@ -70,7 +70,7 @@
 | user_id | int | fk > users.id |
 | company_id | int | fk > companies.id | 
 
-** Reviews
+## Reviews
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
@@ -82,7 +82,7 @@
 | company_id | int | fk > companies.id |
 | user_id | int | fk > users.id | 
 
-** Jobs 
+## Jobs 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
@@ -93,40 +93,40 @@
 | company_id | int | fk > companies.id | 
 | poster_id | int | fk > users.id |
 
-** Save_for_later
+## Save_for_later
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
 | job_id | int | fk > jobs.id |
 | user_id | int | fk > users.id |
 
-** Requirements 
+## Requirements 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
 | requirement | string | not null |
 | job_id | int | fk > jobs.id |
 
-** Applications 
+## Applications 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
 | user_id | int | fk > users.id |
 | job_id | int | fk > jobs.id |
 
-** Conversations
+## Conversations
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
 
-** Conversation Users 
+## Conversation Users 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
 | user_id | int | fk > users.id |
 | conversation_id | int | fk > conversations.id |
 
-** Messages
+## Messages
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
@@ -135,7 +135,7 @@
 | sender_id | int | fk > users.id |
 | conversation_id | int | fk > conversations.id |
 
-** Posts
+## Posts
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
@@ -144,7 +144,7 @@
 | poster_id | int | fk > users.id |
 | company_id | int | fk > companies.id |
 
-** Comments 
+## Comments 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
@@ -153,7 +153,7 @@
 | user_id | int | fk > users.id |
 | post_id | int | fk > posts.id |
 
-** Likes 
+## Likes 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
@@ -162,7 +162,7 @@
 | company_id | int | fk > companies.id |
 
 
-** Projects 
+## Projects 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
@@ -174,7 +174,7 @@
 | team_id | int | fk > teams.id |
 | company_id | int | fk > companies.id |
 
-** Components 
+## Components 
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
