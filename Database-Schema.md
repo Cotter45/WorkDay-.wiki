@@ -2,6 +2,7 @@
 
 ** Companies
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | name | string | not null, unique |
 | profile_picture | string | | 
@@ -13,18 +14,21 @@
 
 ** Industries 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | name | string | not null |
 | company_id | int | fk > companies.id |
 
 ** Perks 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | name | string | not null |
 | company_id | int | fk > companies.id |
 
 ** Users 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | first_name | string | not null |
 | last_name | string | not null |
@@ -39,24 +43,28 @@
 
 ** Employee_Approval
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | user_id | int | fk > users.id |
 | validated | boolean | not null, default: false |
 
 ** Follows 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | user_id | int | fk > users.id |
 | company_id | int | fk > companies.id |
 
 ** Teams 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | name | string | not null |
 | company_id | int | fk > companies.id |
 
 ** Roles 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | title | string | not null |
 | user_id | int | fk > users.id |
@@ -64,6 +72,7 @@
 
 ** Reviews
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | rating | int | not null |
 | work_life | int | |
@@ -75,6 +84,7 @@
 
 ** Jobs 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | title | string | not null |
 | description | text | not null |
@@ -85,34 +95,40 @@
 
 ** Save_for_later
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | job_id | int | fk > jobs.id |
 | user_id | int | fk > users.id |
 
 ** Requirements 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | requirement | string | not null |
 | job_id | int | fk > jobs.id |
 
 ** Applications 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | user_id | int | fk > users.id |
 | job_id | int | fk > jobs.id |
 
 ** Conversations
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 
 ** Conversation Users 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | user_id | int | fk > users.id |
 | conversation_id | int | fk > conversations.id |
 
 ** Messages
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | message | text | |
 | image_url | string | |
@@ -121,6 +137,7 @@
 
 ** Posts
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | description | text | | 
 | image_url | string | |
@@ -129,6 +146,7 @@
 
 ** Comments 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | comment | string | |
 | image_url | string | | 
@@ -137,6 +155,7 @@
 
 ** Likes 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | post_id | int | fk > posts.id |
 | comment_id | int | fk > comments.id |
@@ -145,6 +164,7 @@
 
 ** Projects 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | name | string | not null |
 | description | text | | 
@@ -156,6 +176,7 @@
 
 ** Components 
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | component | string | not null |
 | contents | text | |
