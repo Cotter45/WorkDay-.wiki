@@ -8,9 +8,8 @@ As a student, I want to see an updated favicon so that my instructor can easily 
 **User Story**
 As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application. 
 **Acceptance Criteria**
-- [ ] (Log In) If the username/password combination is wrong, or the user does not exist the login fails. 
-- [ ] (Log In) A message is displayed to the end user indicating which fields are invalid. 
-- [ ] (Sign Up) If the username/email already exists, the signup form fails
+- [ ] (Log In) If the username/password combination is wrong, or the user does not exist the login fails and a message is displayed.
+- [ ] (Sign Up) If the username/email already exists, the signup form fails and a message is displayed.
 - [ ] (Sign Up) A message is displayed to the end user indicating which fields are invalid. 
 
 ***Create a splash page***
