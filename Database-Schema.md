@@ -5,6 +5,8 @@
 |------------|----------|--------|
 | id | int | pk |
 | name | string | not null, unique |
+| email | string | not null, unique |
+| hashed_password | string | not null, unique |
 | profile_picture | string | | 
 | background_image | string | |
 | description | string | |
@@ -30,6 +32,8 @@
 | Column | Type | Attributes |
 |------------|----------|--------|
 | id | int | pk |
+| email | string | not null, unique |
+| hashed_password | string | not null, unique |
 | first_name | string | not null |
 | last_name | string | not null |
 | birthday | date | |
