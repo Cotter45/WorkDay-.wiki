@@ -63,7 +63,7 @@ As a logged in Company superuser I would like to be directed to my company page 
 **User Story**
 As a logged in User I would like to be directed to my profile page and be able to add to, edit and delete my information. However, not my account
 **Acceptance Criteria**
-- [ ] Successful Employee creation leads to profile page where there will be options for additional information to be added, options to edit information and delete account
+- [ ] Successful Employee creation leads to profile page where there will be options for additional information to be added, options to edit information
 - [ ] 4 tiers of employees - Company superuser(access to full information and privileges), Team leader(access to full team information and privileges), employee(access to minimal privileges) and revoked(external privileges revoked)
 - [ ] As a company superuser I would have access to creating teams, setting schedules, editing team/team page and removing any of these things as well
 - [ ] As a team leader I would have access to setting schedules, editing team page as well as delete for these features
