@@ -210,6 +210,8 @@
 | id | int | pk |
 | imageUrl | string | not null |
 | user_id | int | fk > users.id |
+| post_id | int | fk > posts.id |
+| comment_id | int | fk > comments.id |
 | project_id | int | fk > projects.id |
 | team_id | int | fk > teams.id |
 | company_id | int | fk > company.id |
