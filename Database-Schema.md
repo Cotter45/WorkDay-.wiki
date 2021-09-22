@@ -203,6 +203,15 @@
 | team_id | int | fk > teams.id |
 | company_id | int | fk > companies.id |
 
+## Images
+| Column | Type | Attributes |
+| id | int | pk |
+| imageUrl | string | not null |
+| user_id | int | fk > users.id |
+| project_id | int | fk > projects.id |
+| team_id | int | fk > teams.id |
+| company_id | int | fk > company.id |
+
 
 
 
