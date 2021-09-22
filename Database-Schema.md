@@ -6,7 +6,7 @@
 | id | int | pk |
 | name | string | not null, unique |
 | email | string | not null, unique |
-| hashed_password | string | not null, unique |
+| phone | string | not null, unique |
 | profile_picture | string | | 
 | background_image | string | |
 | description | string | |
