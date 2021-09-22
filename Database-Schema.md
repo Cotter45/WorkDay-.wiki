@@ -204,7 +204,9 @@
 | company_id | int | fk > companies.id |
 
 ## Images
+
 | Column | Type | Attributes |
+|------------|----------|--------|
 | id | int | pk |
 | imageUrl | string | not null |
 | user_id | int | fk > users.id |
